@@ -1,0 +1,77 @@
+.contacto {
+  padding: 60px 20px;
+  background-color: @color-fondo-suave;
+  text-align: center;
+
+  h2 {
+    color: @color-acento;
+    margin-bottom: 20px;
+  }
+
+  p {
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .form-contacto {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+    background: #ffffff;
+    border-radius: @radio-borde;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 1.5rem;
+
+    .form-group {
+      margin-bottom: 20px;
+
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: @color-secundario;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 10px;
+        border-radius: @radio-borde;
+        border: 1px solid #ccc;
+        font-family: @fuente-principal;
+        font-size: 0.95rem;
+      }
+
+      textarea {
+        resize: vertical;
+        min-height: 110px;
+      }
+    }
+
+    button {
+      .btn-base();
+      background-color: @color-acento;
+      color: #fff;
+      border: none;
+
+      &:hover {
+        background-color: darken(@color-acento, 10%);
+      }
+    }
+  }
+}
+
+.mapa-contacto {
+  text-align: center;
+  margin-top: 2rem;
+
+  iframe {
+    width: 350px;
+    height: 350px;
+    border: none;
+    border-radius: @radio-borde;
+  }
+}

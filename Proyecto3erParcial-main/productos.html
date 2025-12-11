@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sofis Coffee - Productos</title>
+  <link rel="stylesheet" href="/styles/main.less" />
+</head>
+
+<body>
+
+  {{> header }}
+
+  <section class="productos" id="productos">
+    <div class="container">
+      <h2 class="titulo-productos">Nuestros Productos</h2>
+
+      <div class="grid-tarjetas">
+        {{#each productos}}
+          {{> producto }}
+        {{/each}}
+      </div>
+    </div>
+  </section>
+
+  {{> footer }}
+
+</body>
+<script src="data/nav.js"></script>
+</html>

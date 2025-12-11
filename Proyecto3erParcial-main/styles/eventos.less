@@ -1,0 +1,69 @@
+.eventos {
+  padding: 80px 20px;
+  background-color: lighten(@color-secundario, 10%);
+  text-align: center;
+  color: @color-primario;
+  animation: fadeIn 1s ease-out;
+
+  h2 {
+    font-size: 2.4rem;
+    color: @color-acento;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    font-size: 1.15rem;
+    opacity: 0.9;
+  }
+}
+
+.grid-eventos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.tarjeta-evento {
+  background: #fff;
+  border-radius: 1.2rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease;
+
+  &:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+  }
+
+  img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .contenido-evento {
+    padding: 1.2rem;
+
+    h3 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: @color-acento;
+    }
+
+    .fecha,
+    .lugar {
+      display: block;
+      color: darken(@color-secundario, 25%);
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-top: 0.6rem;
+    }
+  }
+}

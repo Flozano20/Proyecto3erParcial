@@ -1,0 +1,32 @@
+.hero {
+  padding: 120px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, @color-secundario, darken(@color-acento, 10%));
+  color: white;
+
+  h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+
+    .highlight {
+      color: @color-acento;
+    }
+  }
+
+  p {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto 2rem;
+  }
+
+  .btn {
+    .btn-base();
+    background: @color-primario;
+    color: @color-acento;
+
+    &:hover {
+      background: darken(@color-primario, 10%);
+    }
+  }
+}

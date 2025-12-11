@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sofis Coffee - Café Molido Premium</title>
+  <link rel="stylesheet" href="/styles/main.less" />
+</head>
+
+<body>
+
+  {{> header }}
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Bienvenido a <span class="highlight">Sofis Coffee</span></h1>
+        <p>Café molido fresco, artesanal y con el sabor auténtico que tu día merece.</p>
+        <a href="#productos" class="btn">Descubre nuestro producto</a>
+      </div>
+    </section>
+    
+
+    <section class="info-2">
+      <div class="columna-izquierda">
+        {{> mision }}
+        {{> vision }}
+      </div>
+      <div class="columna-derecha">
+        {{> productos }}
+      </div>
+    </section>
+
+    {{> contacto }}
+  </main>
+
+  {{> footer }}
+
+  <script src="data/nav.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+.info-2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  background-color: #fafafa;
+  padding: 60px 20px;
+  border-radius: @radio-borde;
+  margin-top: 2rem;
+
+  .columna-izquierda,
+  .columna-derecha {
+    flex: 1 1 45%;
+    min-width: 260px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    color: @color-secundario;
+  }
+
+  p, ul {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+  }
+
+  @media (max-width: 768px) {
+    padding: 40px 15px;
+
+    .columna-izquierda,
+    .columna-derecha {
+      flex: 1 1 100%;
+    }
+  }
+}

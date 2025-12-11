@@ -1,0 +1,30 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+main {
+  padding-bottom: 3rem;
+}
+
+/* Clases utilitarias genéricas */
+.seccion {
+  padding: 60px 20px;
+}
+
+.texto-centrado {
+  text-align: center;
+}
+
+.btn {
+  .btn-base();
+  background-color: @color-acento;
+  color: @color-primario;
+  border: none;
+  display: inline-block;
+
+  &:hover {
+    background-color: darken(@color-acento, 10%);
+  }
+}
